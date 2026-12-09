@@ -1,0 +1,23 @@
+CYBERWATCH - RESULTADOS DEL ANALISIS
+
+Vulnerabilidades analizadas: 100
+
+Fabricante con mayor frecuencia: Microsoft (5 registros).
+
+El 83.00% presenta severidad alta o critica.
+
+El 1.00% tiene uso conocido en campanas de ransomware.
+
+Distribucion de prioridades:
+prioridad
+URGENTE    51
+ALTA       32
+REVISAR    17
+
+LIMITACIONES:
+Los resultados corresponden a la muestra analizada.
+La prioridad es una clasificacion orientativa.
+Ransomware desconocido no significa ausencia.
+La fecha KEV no representa el primer ataque.
+
+Tiempo promedio hasta inclusion en KEV: 233.06 dias.
